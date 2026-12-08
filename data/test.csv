@@ -1,0 +1,21 @@
+id,family,source,message,item,quantity,unit,color,intent
+M016,S07,hand,Hi do you have georget in gray? plz,georgette,,,grey,stock_check
+M023,S07,hand,do you have rayan in hara? 🙏,rayon,,,green,stock_check
+M025,P06,hand,Kitne ka padega 1500 meter cottan? ok?,cotton,1500.0,meter,,price_check
+M036,T05,hand,"2000 meters georget ka order diya tha, kab milega?",georgette,2000.0,meter,,order_status
+M079,P06,hand,kinte ka padega 2000mtrs cottan?,cotton,2000.0,meter,,price_check
+M095,T05,hand,"bhaiya 150 piece jarjet ka order diya tha, kab milega?",georgette,150.0,piece,,order_status
+M107,S07,hand,do you have dinim in wite?,denim,,,white,stock_check
+M110,O07,hand,1200 jorjet yelow pack kaarwa do,georgette,1200.0,,yellow,place_order
+M120,S07,hand,sir do you have rayoon in pinkk? asap,rayon,,,pink,stock_check
+M143,O07,hand,hi 500 georget laal pack karwa do jaldi,georgette,500.0,,red,place_order
+M150,O07,hand,namaste 600 rayon yelow pack karwa do,rayon,600.0,,yellow,place_order
+M152,T05,hand,"Namaste 400mtrs selk ka order diya tha, kab milega",silk,400.0,meter,,order_status
+M154,P06,hand,kitne ka padega 250m jarjet?,georgette,250.0,meter,,price_check
+M172,T05,hand,"1500 meters viscose ka ordder diya tha, kab milega? urgent",viscose,1500.0,meter,,order_status
+M180,O07,hand,500 linnen lal pack karwa do,linen,500.0,,red,place_order
+M184,S07,hand,do you have cotton in safed,cotton,,,white,stock_check
+M187,T05,hand,"1500 metre cottan ka order diya tha, kab milega?",cotton,1500.0,meter,,order_status
+M188,P06,hand,namaste kitne ka padega 2000 roll poly cotton? ok??,poly cotton,2000.0,roll,,price_check
+M192,P06,hand,hi kitne ka padega 100 rolls lenin?,linen,100.0,roll,,price_check
+M197,O07,hand,1200 coton blue pack karwa do ok?,cotton,1200.0,,blue,place_order

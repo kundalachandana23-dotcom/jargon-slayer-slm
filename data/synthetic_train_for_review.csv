@@ -1,0 +1,151 @@
+id,message,item,quantity,unit,color,intent
+M002,mera order kab aayega? jaldi,null,null,null,null,order_status
+M003,"hello, denim neela rate list bhej do ok??",denim,null,null,blue,price_check
+M004,"poly coton ka best priec do, 1500 metre chaihye",poly cotton,1500,meter,null,price_check
+M005,trackinng numbr bhejjo order ka,null,null,null,null,order_status
+M006,hi lenin grey hai ya khatam?,linen,null,null,grey,stock_check
+M007,"bhaiya rayon ka order dena hai, 300mtrs redd",rayon,300,meter,red,place_order
+M008,bhai transoprt mein gaya kya mera maaal?,null,null,null,null,order_status
+M009,mujhe 500 rolls rayoon chahiye bluee mein,rayon,500,roll,blue,place_order
+M010,kal ka lenin red odrer ka update do,linen,null,null,red,order_status
+M012,hi cotton grey 500mtrs ka final rate bhejna,cotton,500,meter,grey,price_check
+M013,"poly cotton ka order dena hai, 800 metre wite thanks",poly cotton,800,meter,white,place_order
+M014,linnen redd availalbe hai kya,linen,null,null,red,stock_check
+M015,"delivery late ho rahi hai, viskos kab tak aayega",viscose,null,null,null,order_status
+M017,bhaiya mera order kab aayega,null,null,null,null,order_status
+M018,2000 meter viskos lagwa do bhai,viscose,2000,meter,null,place_order
+M019,ji transport mein gaya kya mera maal??,null,null,null,null,order_status
+M020,linen ka maal aaya kya?,linen,null,null,null,stock_check
+M021,namaste bhaiya lal viskos ka kya rate hai,viscose,null,null,red,price_check
+M026,boss jorjet ka rate batao yelow wala,georgette,null,null,yellow,price_check
+M027,Hi bhaya hara viskos ka kya rate hai urgent,viscose,null,null,green,price_check
+M028,Order status batoa,null,null,null,null,order_status
+M029,Sir 250kg linen lagwa do bhhai urgent,linen,250,kg,null,place_order
+M030,Bhaiya white polycotton ka kya rate hai,poly cotton,null,null,white,price_check
+M031,viscos available? 400 chahiye jaldi,viscose,400,null,null,stock_check
+M032,"Bhai rayan ka order dena hai, 1000 metre gulabi",rayon,1000,meter,pink,place_order
+M033,"jarjet ka bets price do, 150 meter chahiye",georgette,150,meter,null,price_check
+M034,"delivery late ho rahi hai, reyon kab tak aayega",rayon,null,null,null,order_status
+M035,pls send 1200mtrs wite denim ok?,denim,1200,meter,white,place_order
+M037,dinim ka rate batao yellow walla,denim,null,null,yellow,price_check
+M038,Namaste bhai 1000 pieces rayon mil jyega kya wite mein? plz,rayon,1000,piece,white,stock_check
+M039,yelow wala linnen aaj milega? urgent,linen,null,null,yellow,stock_check
+M040,Bhaiya rayan gulabi hai ya khatam??,rayon,null,null,pink,stock_check
+M041,pls send 50 kilo blak linen,linen,50,kg,black,place_order
+M042,Ji viskos 400kgs green book kar lo,viscose,400,kg,green,place_order
+M043,sir 200m lenin marun bhej do asap,linen,200,meter,maroon,place_order
+M044,oredr status batao thanks,null,null,null,null,order_status
+M045,trackiing number bhjo ordeer ka,null,null,null,null,order_status
+M046,sir mujhe 250mtr polycotton chahiye neela mein ok??,poly cotton,250,meter,blue,place_order
+M048,"Bhai kal wala order kahan hai, abbhi tak nahi pahuncha",null,null,null,null,order_status
+M049,bhai redd lenin 250 meter dispatch kardo kal tak,linen,250,meter,red,place_order
+M051,Boss rate? georget pink,georgette,null,null,pink,price_check
+M052,rate? poly cotn wite,poly cotton,null,null,white,price_check
+M053,500m viscos abhi stock me hai??,viscose,500,meter,null,stock_check
+M054,"Helol, silck lal rate list bhhej do jaldi",silk,null,null,red,price_check
+M055,"sir same poly cotton marun dobara bhej do, 300kgs plz",poly cotton,300,kg,maroon,place_order
+M056,Ji black wala silk aaj milega? urgent,silk,null,null,black,stock_check
+M057,120 rolls rayon lagwa do bhai,rayon,120,roll,null,place_order
+M058,Tracking number bhejo odrer ka thanks,null,null,null,null,order_status
+M060,300mtr selk abhi stock me hai? urgent,silk,300,meter,null,stock_check
+M061,polycotton 600mtr maroon bok kar lo ok?,poly cotton,600,meter,maroon,place_order
+M062,mera ordeer kab aayega?,null,null,null,null,order_status
+M063,lenin 250 ka kya rate hai,linen,250,null,null,price_check
+M064,"delivery late ho raih hai, reyon kab tak aayega?",rayon,null,null,null,order_status
+M065,hello viscos 1500 ka kya rate hai,viscose,1500,null,null,price_check
+M066,blue viscos wala parcel nahi aaya abhi tak urgent,viscose,null,null,blue,order_status
+M067,viskos avialable? 1000 chahiye,viscose,1000,null,null,stock_check
+M070,order stauts batao,null,null,null,null,order_status
+M072,Tracking number bhejo order ka,null,null,null,null,order_status
+M073,namaste dinim grn availalbe hai kya? asap,denim,null,null,green,stock_check
+M074,bhaiya bhai 50mtrs viscos mil jayega kya nila mein?,viscose,50,meter,blue,stock_check
+M075,silck redd hai ya khatam?,silk,null,null,red,stock_check
+M076,"rayoon ka best price do, 800 metre chahiye",rayon,800,meter,null,price_check
+M078,"kotton ka best pirce do, 150mtrs chahiye thanks",cotton,150,meter,null,price_check
+M081,bhai linnen 200 meters safed book kar lo,linen,200,meter,white,place_order
+M084,"saame lenin gray dobara bhej do, 400 meter thanks",linen,400,meter,grey,place_order
+M087,300 meters linnen lagwa do bhai,linen,300,meter,null,place_order
+M088,trakcing number behjo order ka,null,null,null,null,order_status
+M089,bhai wite dinim 1500 meter dispatch kardo kal tak,denim,1500,meter,white,place_order
+M090,bhaiya silck available? 1200 chahiye thanks,silk,1200,null,null,stock_check
+M091,bhai peela denam 1500 meters dispatch kardo kal tak 🙏,denim,1500,meter,yellow,place_order
+M093,hello rayon ka maal aaya kya? urgent,rayon,null,null,null,stock_check
+M094,Selk green 1500mtr ka final ratte bhejna,silk,1500,meter,green,price_check
+M097,"bhai kal wala order kahan hai, abhi tak nahi pahuncha",null,null,null,null,order_status
+M098,rayoon 120 ka kya rate hai ok?,rayon,120,null,null,price_check
+M099,Dinim ka rate batao gulabi wala jaldi,denim,null,null,pink,price_check
+M100,pls send 800 meter grn selk asap,silk,800,meter,green,place_order
+M102,hi green georgette wala parcel naih aaay abhi tak ok?,georgette,null,null,green,order_status
+M103,Bhaiya bhai 300 pc linen mil jayega kya grey mein? asap,linen,300,piece,grey,stock_check
+M104,Bhai transport mein gayya kya mera maal,null,null,null,null,order_status
+M105,"viscose ka best price do, 1000 pieces chahiye",viscose,1000,piece,null,price_check
+M106,boss bhai 100 pieces jarjet mil jayyega kya maroon mein? thanks,georgette,100,piece,maroon,stock_check
+M108,"boss bhai kal wala order kahan hai, abhi tak nahi pahuncha",null,null,null,null,order_status
+M109,denim lal 1500m ka final raet bhejna,denim,1500,meter,red,price_check
+M112,bhaiya mujhe 150kgs viskos chahiye blue mein,viscose,150,kg,blue,place_order
+M113,kal ka selk gray order ka update do,silk,null,null,grey,order_status
+M114,Hello kal ka reyon nila ordder ka upadte do,rayon,null,null,blue,order_status
+M115,linnen black hai ya khatam? thanks,linen,null,null,black,stock_check
+M116,"hi bhai kal wala order kahan hai, abhi tak nahi pahuncha",null,null,null,null,order_status
+M118,denim 800mtrs yelow book kar lo,denim,800,meter,yellow,place_order
+M119,kal ka viscose white order ka update do,viscose,null,null,white,order_status
+M121,Ji 400mtrs viscose neela bhej do jaldi,viscose,400,meter,blue,place_order
+M122,georgette 150 ka kya rate hai,georgette,150,null,null,price_check
+M123,mujhe 1000 meter silck chahiye yelow meiin,silk,1000,meter,yellow,place_order
+M124,rate? georgette lal plz,georgette,null,null,red,price_check
+M125,"Same linen grey dobara bhej do, 600 rolls",linen,600,roll,grey,place_order
+M127,boss rayon yelow 300mtrs ka final rate bhejna urgent,rayon,300,meter,yellow,price_check
+M128,bhaiya 500 meter georget abhi stock me hai? jaldi,georgette,500,meter,null,stock_check
+M129,pls send 120m pink dinim 🙏,denim,120,meter,pink,place_order
+M130,bhai nila selk 300 metre dispatch kardo kal tak 🙏,silk,300,meter,blue,place_order
+M131,bhaiya green dinim ka kya rate hai,denim,null,null,green,price_check
+M132,wite wala viskos aaj milega?,viscose,null,null,white,stock_check
+M133,Bhaiya pink poly cotton ka kya rate hai urgent,poly cotton,null,null,pink,price_check
+M134,boss polycotton redd 200m ka final rate bhejna asap,poly cotton,200,meter,red,price_check
+M135,"bhaiya delivery late ho rahi hai, rayon kab tak aayega?",rayon,null,null,null,order_status
+M136,Bhaiya red dinim waal parcel nahi aaya abih tak,denim,null,null,red,order_status
+M137,mera odrer kab aayega? ok??,null,null,null,null,order_status
+M138,"bhai jarjet ka ordder dena hai, 600 rolls grey urgent",georgette,600,roll,grey,place_order
+M139,"same dinim wite dobara bhej do, 100mtr",denim,100,meter,white,place_order
+M140,viskos available? 250 chahiye,viscose,250,null,null,stock_check
+M141,bhaiya viscos blue available hai kya?,viscose,null,null,blue,stock_check
+M144,120 kilo lenin abhi stock me hai? urgent,linen,120,kg,null,stock_check
+M145,linnen laal hai ya khatam?,linen,null,null,red,stock_check
+M146,mujhe 250kgs rayon chahiye marun mein,rayon,250,kg,maroon,place_order
+M147,"delivery late ho raahi hai, viskos kab tak aayega??",viscose,null,null,null,order_status
+M148,dinim ka maal aaya kya? asap,denim,null,null,null,stock_check
+M151,"hi viskos ka odrer dena hai, 150 metre white jaldi",viscose,150,meter,white,place_order
+M153,boss 400 meter viscos abhi stock me hai? plz,viscose,400,meter,null,stock_check
+M155,viscose available? 150 chahiye,viscose,150,null,null,stock_check
+M156,bhai rate? viscose blak,viscose,null,null,black,price_check
+M157,namaste viscos 300kgs safed book kar lo,viscose,300,kg,white,place_order
+M158,150mtrs denim blak behj do,denim,150,meter,black,place_order
+M159,200mtr poly coton hara bhje do 🙏,poly cotton,200,meter,green,place_order
+M161,250m linnen lagwa do bhai,linen,250,meter,null,place_order
+M162,namaste transport mein gaya kya mera maal,null,null,null,null,order_status
+M163,mera order kab aayega? thanks,null,null,null,null,order_status
+M164,kal ka cotton kala order ka update do,cotton,null,null,black,order_status
+M165,200 meters viscos blue bhej do,viscose,200,meter,blue,place_order
+M166,"namaste bhai kal wala order kahan hai, abhi tak nhi pahuuncha ok",null,null,null,null,order_status
+M167,rayoon ka rate batao lal wala,rayon,null,null,red,price_check
+M168,poly cotn blak available hai kya?,poly cotton,null,null,black,stock_check
+M169,bhai 1000 pc viscos mil jayega kya grey mein? thanks,viscose,1000,piece,grey,stock_check
+M170,Bhai odrer status batao,null,null,null,null,order_status
+M173,jarjet 600 ka kya rate hai ok??,georgette,600,null,null,price_check
+M175,boss denam pinkk available hai kya? jaldi,denim,null,null,pink,stock_check
+M177,polycotton ka maal aaya kya?,poly cotton,null,null,null,stock_check
+M179,Safed wala poly cotn aaj milega?,poly cotton,null,null,white,stock_check
+M181,"hello, selk blue raet list bhej do thanks",silk,null,null,blue,price_check
+M182,hi grey wala viscose aaj milega?,viscose,null,null,grey,stock_check
+M183,"hello, cotton pila raet list bhej do",cotton,null,null,yellow,price_check
+M185,bhi bluee viscose 1000 metre dispatch kardo kal tak ok,viscose,1000,meter,blue,place_order
+M186,"Hello, viskos redd rate list bhej do",viscose,null,null,red,price_check
+M189,order status batao,null,null,null,null,order_status
+M190,"same viscos gulabi dobara bhej do, 100mtrs ok",viscose,100,meter,pink,place_order
+M191,polycotton ka raet batao pinkk wala urgent,poly cotton,null,null,pink,price_check
+M193,namaste redd rayon wala parcel nahi aaya abhi tak,rayon,null,null,red,order_status
+M195,pls send 1200mtrs yellow selk,silk,1200,meter,yellow,place_order
+M196,Bhaiya rate? rayon grey,rayon,null,null,grey,price_check
+M198,linen ka maaal aaya kya?,linen,null,null,null,stock_check
+M199,transport mein gaya kya mera maal?,null,null,null,null,order_status
+M200,white silk wala parcel nahi aaya abhi tak,silk,null,null,white,order_status

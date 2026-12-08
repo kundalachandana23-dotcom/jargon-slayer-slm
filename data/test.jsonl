@@ -1,0 +1,20 @@
+{"id": "M016", "family": "S07", "source": "hand", "message": "Hi do you have georget in gray? plz", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "grey", "intent": "stock_check"}}
+{"id": "M023", "family": "S07", "source": "hand", "message": "do you have rayan in hara? 🙏", "label": {"item": "rayon", "quantity": null, "unit": null, "color": "green", "intent": "stock_check"}}
+{"id": "M025", "family": "P06", "source": "hand", "message": "Kitne ka padega 1500 meter cottan? ok?", "label": {"item": "cotton", "quantity": 1500, "unit": "meter", "color": null, "intent": "price_check"}}
+{"id": "M036", "family": "T05", "source": "hand", "message": "2000 meters georget ka order diya tha, kab milega?", "label": {"item": "georgette", "quantity": 2000, "unit": "meter", "color": null, "intent": "order_status"}}
+{"id": "M079", "family": "P06", "source": "hand", "message": "kinte ka padega 2000mtrs cottan?", "label": {"item": "cotton", "quantity": 2000, "unit": "meter", "color": null, "intent": "price_check"}}
+{"id": "M095", "family": "T05", "source": "hand", "message": "bhaiya 150 piece jarjet ka order diya tha, kab milega?", "label": {"item": "georgette", "quantity": 150, "unit": "piece", "color": null, "intent": "order_status"}}
+{"id": "M107", "family": "S07", "source": "hand", "message": "do you have dinim in wite?", "label": {"item": "denim", "quantity": null, "unit": null, "color": "white", "intent": "stock_check"}}
+{"id": "M110", "family": "O07", "source": "hand", "message": "1200 jorjet yelow pack kaarwa do", "label": {"item": "georgette", "quantity": 1200, "unit": null, "color": "yellow", "intent": "place_order"}}
+{"id": "M120", "family": "S07", "source": "hand", "message": "sir do you have rayoon in pinkk? asap", "label": {"item": "rayon", "quantity": null, "unit": null, "color": "pink", "intent": "stock_check"}}
+{"id": "M143", "family": "O07", "source": "hand", "message": "hi 500 georget laal pack karwa do jaldi", "label": {"item": "georgette", "quantity": 500, "unit": null, "color": "red", "intent": "place_order"}}
+{"id": "M150", "family": "O07", "source": "hand", "message": "namaste 600 rayon yelow pack karwa do", "label": {"item": "rayon", "quantity": 600, "unit": null, "color": "yellow", "intent": "place_order"}}
+{"id": "M152", "family": "T05", "source": "hand", "message": "Namaste 400mtrs selk ka order diya tha, kab milega", "label": {"item": "silk", "quantity": 400, "unit": "meter", "color": null, "intent": "order_status"}}
+{"id": "M154", "family": "P06", "source": "hand", "message": "kitne ka padega 250m jarjet?", "label": {"item": "georgette", "quantity": 250, "unit": "meter", "color": null, "intent": "price_check"}}
+{"id": "M172", "family": "T05", "source": "hand", "message": "1500 meters viscose ka ordder diya tha, kab milega? urgent", "label": {"item": "viscose", "quantity": 1500, "unit": "meter", "color": null, "intent": "order_status"}}
+{"id": "M180", "family": "O07", "source": "hand", "message": "500 linnen lal pack karwa do", "label": {"item": "linen", "quantity": 500, "unit": null, "color": "red", "intent": "place_order"}}
+{"id": "M184", "family": "S07", "source": "hand", "message": "do you have cotton in safed", "label": {"item": "cotton", "quantity": null, "unit": null, "color": "white", "intent": "stock_check"}}
+{"id": "M187", "family": "T05", "source": "hand", "message": "1500 metre cottan ka order diya tha, kab milega?", "label": {"item": "cotton", "quantity": 1500, "unit": "meter", "color": null, "intent": "order_status"}}
+{"id": "M188", "family": "P06", "source": "hand", "message": "namaste kitne ka padega 2000 roll poly cotton? ok??", "label": {"item": "poly cotton", "quantity": 2000, "unit": "roll", "color": null, "intent": "price_check"}}
+{"id": "M192", "family": "P06", "source": "hand", "message": "hi kitne ka padega 100 rolls lenin?", "label": {"item": "linen", "quantity": 100, "unit": "roll", "color": null, "intent": "price_check"}}
+{"id": "M197", "family": "O07", "source": "hand", "message": "1200 coton blue pack karwa do ok?", "label": {"item": "cotton", "quantity": 1200, "unit": null, "color": "blue", "intent": "place_order"}}

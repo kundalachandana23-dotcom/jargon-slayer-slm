@@ -1,0 +1,24 @@
+
+LOOM SCRIPT (about 3:00, ~380 words) - speak naturally, do not read word for word
+
+[0:00-0:25] SCREEN: GitHub README top (title + results table)
+"Hi, I'm TODO your name. My question: can a small model, Qwen2.5-1.5B-Instruct fine-tuned with LoRA, turn noisy Hinglish
+WhatsApp messages from a textile distributor into reliable JSON? I trained on a Colab T4 and tested on 20 messages
+the model never saw."
+
+[0:25-0:50] SCREEN: data/ folder, then results/test_set_sha256.txt
+"I generated 200 synthetic messages from 40 template families. I hand-labelled 50 myself, kept 20 as a frozen test set
+from four whole template families so there is no leakage, and trained on 30 hand labels plus 150 checked synthetic ones."
+
+[0:50-1:50] SCREEN: notebook Phase 4 cell (or terminal) running infer.py --compare
+"Now a new message the model has never seen: 'bhai 300 meter rayon laal chahiye, rate bata do'. Here is the BASE model output: [read it].
+Here is the FINE-TUNED output: [read it]. [Say honestly what differs: types, null handling, intent.]"
+
+[1:50-2:35] SCREEN: results/scores.json, then comparison.csv, then failure_case.json
+"On the 20 unseen messages the base model got 0 out of 20, 0.0 percent, and the fine-tuned model got
+13 out of 20, 65.0 percent. Exact match means valid JSON, exactly five keys, and every value correct in type and value.
+Here is a real failure: [open failure_case.json and explain input, output, what was wrong]."
+
+[2:35-3:00] SCREEN: README limitations
+"My conclusion: [your own words - see MY_CONCLUSION_NOTES]. Limits: only 20 test messages, synthetic template data, one run.
+Everything is reproducible from the repo. Thanks for watching."

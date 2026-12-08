@@ -1,0 +1,12 @@
+{
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.27.0",
+  "peft": "0.22.0",
+  "accelerate": "1.16.0",
+  "pandas": "2.2.3",
+  "cuda_available": true,
+  "gpu": "Tesla T4",
+  "gpu_memory_gb": 15.6,
+  "recorded_at": "2026-12-08 14:15:16"
+}

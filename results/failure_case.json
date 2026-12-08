@@ -1,0 +1,32 @@
+{
+  "model": "fine-tuned",
+  "id": "M023",
+  "family": "S07",
+  "message": "do you have rayan in hara? 🙏",
+  "gold": {
+    "item": "rayon",
+    "quantity": null,
+    "unit": null,
+    "color": "green",
+    "intent": "stock_check"
+  },
+  "raw_output": "{\"item\": \"rayon\", \"quantity\": null, \"unit\": null, \"color\": \"yellow\", \"intent\": \"stock_check\"}",
+  "parsed": {
+    "item": "rayon",
+    "quantity": null,
+    "unit": null,
+    "color": "yellow",
+    "intent": "stock_check"
+  },
+  "strict_json": true,
+  "json_found": true,
+  "exact": false,
+  "field_correct": {
+    "item": true,
+    "quantity": true,
+    "unit": true,
+    "color": false,
+    "intent": true
+  },
+  "problem": "wrong values: color (expected 'green', got 'yellow')"
+}

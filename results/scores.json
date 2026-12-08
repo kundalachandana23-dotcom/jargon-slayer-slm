@@ -1,0 +1,39 @@
+{
+  "n_test": 20,
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "test_set_sha256": "a2ef6a60a6dac51180aaef397c85b4ce1780c6bdd3e503c42474055f266d3b37",
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 100,
+    "repetition_penalty": 1.0
+  },
+  "prompt_and_decoding_sha256": "875a53130677e672fa22a7825b2523b6b42af8a7c976e8a58eae438969181f92",
+  "scoring_rule": "exact match on parsed JSON: exactly 5 keys, equal type and value; invalid JSON or missing/extra key scores 0; spacing/key order ignored; markdown fences are stripped for BOTH models",
+  "base": {
+    "exact_correct": 0,
+    "exact_match_pct": 0.0,
+    "json_found": 20,
+    "strict_json_only": 8,
+    "field_accuracy_pct": {
+      "item": 65.0,
+      "quantity": 100.0,
+      "unit": 50.0,
+      "color": 80.0,
+      "intent": 45.0
+    }
+  },
+  "finetuned": {
+    "exact_correct": 13,
+    "exact_match_pct": 65.0,
+    "json_found": 20,
+    "strict_json_only": 20,
+    "field_accuracy_pct": {
+      "item": 100.0,
+      "quantity": 100.0,
+      "unit": 75.0,
+      "color": 90.0,
+      "intent": 100.0
+    }
+  },
+  "finished_at": "2026-12-08 14:51:58"
+}
